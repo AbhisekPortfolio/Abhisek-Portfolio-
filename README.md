@@ -6,8 +6,8 @@
 - 🚀 **What I Build:** Scalable predictive models, CNN-based computer vision pipelines, RAG-powered LLM assistants, and automated MLOps workflows.
 - 🛠️ **Core Stack:** Python • SQL • PyTorch • TensorFlow • Hugging Face • LangChain • Apache Spark • Docker • Kubernetes • AWS • Power BI
 - 💼 **Open To:** Full-time **Data Scientist**, **Machine Learning Engineer**, or **Data Analyst** roles (Immediate Joiner).
-- 🌐 **Portfolio:** [abhisek-das.vercel.app](https://vercel.app) | **LinkedIn:** [://linkedin.com](https://www.://linkedin.com)
-- 📫 **Email:** abhisekdas86091@gmail.com
+- 🌐| **LinkedIn:** [://linkedin.com](https://www.://linkedin.com)
+  
 
 ---
 
